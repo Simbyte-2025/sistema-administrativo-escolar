@@ -1,0 +1,6 @@
+RUN,DV,Nombres,Apellido Paterno,Apellido Materno,Fecha Nacimiento,Genero,Direccion,Comuna,Telefono,Email
+12345678,5,Juan,Perez,Garcia,2010-05-15,Masculino,Av. Principal 123,Santiago,+56912345678,juan.perez@email.cl
+23456789,1,Maria,Rodriguez,Martinez,2010-08-22,Femenino,Calle Norte 456,Providencia,+56923456789,maria.rodriguez@email.cl
+34567890,3,Carlos,Lopez,Sanchez,2010-03-10,Masculino,Pasaje Sur 789,Nuñoa,+56934567890,carlos.lopez@email.cl
+45678901,7,Ana,Martinez,Fernandez,2010-11-25,Femenino,Av. Central 321,Las Condes,+56945678901,ana.martinez@email.cl
+56789012,4,Pedro,Diaz,Castro,2010-07-08,Masculino,Calle Este 147,Maipu,+56956789012,pedro.diaz@email.cl

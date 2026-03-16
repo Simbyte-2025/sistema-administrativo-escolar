@@ -1,0 +1,11 @@
+RUN,DV,Nombres,Apellido Paterno,Apellido Materno,Fecha Nacimiento,Genero,Direccion,Comuna,Telefono,Email
+12345678,5,Maria,Garcia,Lopez,2010-05-15,Femenino,Av. Principal 123,Santiago,+56912345678,maria.garcia@email.cl
+23456789,1,Juan,Rodriguez,Martinez,2010-08-22,Masculino,Calle Norte 456,Providencia,+56923456789,juan.rodriguez@email.cl
+34567890,3,Carlos,Lopez,Sanchez,2010-03-10,Masculino,Pasaje Sur 789,Ñuñoa,+56934567890,carlos.lopez@email.cl
+45678901,7,Ana,Martinez,Fernandez,2010-11-25,Femenino,Av. Central 321,Las Condes,+56945678901,ana.martinez@email.cl
+56789012,4,Laura,Diaz,Castro,2010-07-08,Femenino,Calle Este 147,Maipú,+56956789012,laura.diaz@email.cl
+67890123,9,Pedro,Muñoz,Gonzalez,2010-02-18,Masculino,Av. Oeste 258,La Florida,+56967890123,pedro.munoz@email.cl
+78901234,2,Sofia,Torres,Flores,2010-09-30,Femenino,Pasaje Norte 369,Pudahuel,+56978901234,sofia.torres@email.cl
+89012345,6,Diego,Hernandez,Ramirez,2010-04-12,Masculino,Calle Sur 741,Vitacura,+56989012345,diego.hernandez@email.cl
+90123456,8,Isabella,Soto,Lira,2010-12-05,Femenino,Av. Oriente 852,San Bernardo,+56990123456,isabella.soto@email.cl
+01234567,0,Matias,Aguilar,Palma,2010-06-20,Masculino,Pasaje Centro 963,Peñalolén,+56901234567,matias.aguilar@email.cl

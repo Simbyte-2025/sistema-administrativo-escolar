@@ -1,0 +1,49 @@
+# Node
+node_modules/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.vite/
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+backend.log
+frontend.log
+*.log
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
+sae-backend/uploads/
+sae-backend/sae.db-journal
+user_input_files/
+sae-frontend/--store-dir
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+
+# Python cache if any support scripts are added later
+__pycache__/
+*.pyc
